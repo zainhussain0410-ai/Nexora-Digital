@@ -1,0 +1,22 @@
+
+PROJECT: NEXORA DIGITAL
+
+PROMPT 1: BRAND IDENTITY
+Create a professional brand identity for a digital
+creative agency named Nexora Digital.
+
+PROMPT 2: WEBSITE HEADINGS
+Generate modern and engaging headings for the
+Home, About, Services, Portfolio and Contact sections.
+
+PROMPT 3: SERVICE DESCRIPTIONS
+Write professional descriptions for Web Development,
+Graphic Design and Digital Marketing services.
+
+PROMPT 4: ABOUT US
+Generate engaging About Us content for a modern
+digital solutions agency.
+
+PROMPT 5: CONTACT SECTION
+Write friendly and professional contact section
+content encouraging visitors to contact the agency.
